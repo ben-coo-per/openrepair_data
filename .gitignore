@@ -36,7 +36,6 @@ ENV/
 
 # Data files (uncomment specific files you want to ignore)
 # *.csv
-aggregate_data/Open*
 
 # Logs
 *.log
