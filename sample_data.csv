@@ -1,0 +1,101 @@
+id,data_provider,country,partner_product_category,product_category,product_category_id,brand,year_of_manufacture,product_age,repair_status,repair_barrier_if_end_of_life,group_identifier,event_date,problem
+rcdenmark_6276,Repair Café Denmark,DNK,Husholdningsapparater ~ Nilfisk Elite støvsuger,Vacuum,34,Energy ECO,,,End of life,Repair information not available,Haslev,2025-06-24,
+rcint_136050,Repair Café International,FRA,Tools electric ~ Electric drill / Power drill,Power tool,24,Metabo,,,Fixed,,Gif-sur-Yvette,2025-06-11,batterie NiCd HS. conversion Li-ion 3S2P.
+restart_13126,The Restart Project,GBR,Small kitchen item ~ Scales,Small home electrical,28,Salter,,,End of life,,Crystal Palace Library of Things,2019-05-12,Doesnt turn on.
+rcint_10644,Repair Café International,NLD,Household appliances electric ~ Electric kettle / Electric jug,Kettle,14,Tomado,,,End of life,,Laren (Noord-Holland),2018-10-06,Plastic verbogen moeilijk in te drukken. Schakelaar defect.
+rcint_49972,Repair Café International,NLD,Toys electric ~ Toy crane,Toy,32,Playmobil,2010.0,12.0,Fixed,,Houten,2022-12-17,bedrading. contacten schoongemaakt.
+restart_53985,The Restart Project,GBR,Lamp ~ Lamp,Lamp,15,Unknown,2018.0,5.0,Fixed,,Harborough Fixers,2023-10-07,new lamp holder needed.
+restart_54674,The Restart Project,FRA,Small kitchen item ~ Balance,Small home electrical,28,Unknown,,,Fixed,,Repair Café Lille Centre,2023-10-21,
+rcwales_7985,Repair Cafe Wales,GBR,Electrical Item ~ Lamp,Lamp,15,Habitat,,,End of life,Item too worn out,"Cardiff, Rhiwbina",2022-12-04,"Faulty switch. In the testers opinion, lamp is class 1 so should be earthed. Recommendation Dont use."
+rcdenmark_19424,Repair Café Denmark,DNK,Værktøj/haveredskaber ~ Kompostkværn,Large home electrical,17,Ved ikke,,,Fixed,,Høng,2025-06-11,
+restart_123328,The Restart Project,GBR,Kettle ~ Kettle,Kettle,14,Kenwood,,,Fixed,,Repair Cafe Leighton Buzzard,2025-04-26,Fixed. On/off switch will not stay on.
+restart_118078,The Restart Project,SWE,Power tool ~ Steam cleaner,Power tool,24,Ariete,2020.0,5.0,Repairable,,Repair Cafe Malmö,2025-04-27,Does not steam.
+restart_3513,The Restart Project,USA,Mobile ~ iPhone,Mobile,19,Apple,,,Fixed,,Restart Center ECFS,2016-10-31,Cracked screen.
+rcwales_12160,Repair Cafe Wales,GBR,Electrical Item ~ Coffee Maker,Coffee maker,36,Magmix,,,End of life,Repair information not available,Newport RE:MAKE,2023-11-04,No power.
+rcwales_35215,Repair Cafe Wales,GBR,Electrical Item ~ Toy,Toy,32,fisher price,,,Fixed,,Machynlleth,2025-03-29,loose spring.
+rcdenmark_12871,Repair Café Denmark,DNK,Værktøj/haveredskaber ~ Hækkeklipper,Power tool,24,Bosch,,,End of life,Item too worn out,Direktøren Faaborg,2025-07-17,
+rctoronto_1519,Repair Café Toronto,CAN,Helicopter toy,Toy,32,Unknown,,,Unknown,,Repair Café Toronto,2016-11-19,
+restart_7161,The Restart Project,GBR,Lamp ~ Lamp,Lamp,15,Unknown,,,Fixed,,Share and Repair,2018-02-03,
+rcint_37579,Repair Café International,NLD,Other ~ Plug,Battery/charger/adapter,2,Unknown,,,Fixed,,Utrecht-Oost,2022-04-30,"Snoer moet opnieuw op de stekker aangesloten worden, maar stekker is niet open te krijgen. Stekker geopend."
+rcwales_6540,Repair Cafe Wales,GBR,Electrical Item ~ Power Tool e.g. DIY tool,Power tool,24,Pro user,,,Unknown,,Ruthin,2022-07-02,PAT test for pro user generater.
+rcint_111638,Repair Café International,NLD,Computer equipment / phones ~ Printer / scanner,Printer/scanner,25,Canon,,,Fixed,,Oss,2025-01-29,gereset.
+restart_18125,The Restart Project,GBR,Portable radio,Portable radio,23,Pure,2012.0,8.0,End of life,,Share and Repair,2020-10-24,Display doesn't light up so hard to switch channels.
+rcint_12383,Repair Café International,GBR,Display and sound equipment ~ Radio / CD player,Hi-Fi separates,13,Roberts,,,Fixed,,Horsham,2018-12-01,
+rcint_138069,Repair Café International,CAN,Household appliances electric ~ Floor lamp / Standard lamp,Lamp,15,Stefano Cevoli,1980.0,44.0,Fixed,,Montreal,2024-09-21,"Faux contact, câbles corrodés. Mauvais contact et s'éteint souvent. Socket acheté par le client."
+restart_110724,The Restart Project,NZL,Small kitchen item ~ Stick blender,Food processor,37,Unknown,,,Fixed,,Otaki Repair Café,2025-03-01,
+anstiftung_32343,anstiftung,DEU,Haushaltsgeräte ~ Staubsauger,Vacuum,34,Unknown,,,Repairable,,42327,2024-09-14,Ein / Aus Schalter defekt.
+rcint_140096,Repair Café International,FRA,Tools electric ~ Electric drill / Power drill,Power tool,24,Ryobi,,,Repairable,,Nantes Erdre,2025-03-22,interrupteur à remplacer. FAUX CONTACT.
+anstiftung_31322,anstiftung,DEU,Elektro divers ~ Nähmaschine,Sewing machine,27,Singer,2014.0,10.0,Fixed,,2711,2024-08-07,Motorlager fest.
+rcint_41117,Repair Café International,NLD,Tools electric ~ Water pump,Power tool,24,Trajet,2000.0,22.0,Fixed,,Wijk bij Duurstede,2022-05-28,snoer gebroken. Snoer gerepareerd. loopt nog.
+anstiftung_24941,anstiftung,DEU,Unterhaltungselektronik ~ Fernseher,Flat screen,8,JVC,,,End of life,Spare parts too expensive,71116,2025-05-03,Geht nicht mehr an.
+rcint_52355,Repair Café International,NLD,Display and sound equipment ~ Photo camera,Digital compact camera,5,Kodak,,,Repairable,,Capelle aan den IJssel,2022-03-17,zinkbatterij. geeft 'batterij' leeg aan. batterij vervangen door alkaline. met alkaline batterij doet ie het.
+restart_131763,The Restart Project,GBR,Decorative or safety lights ~ Decorative Lights,Decorative or safety lights,3,Unknown,2020.0,5.0,Fixed,,Remake Repair Hub,2025-07-12,
+restart_23630,The Restart Project,GBR,Small kitchen item ~ Mixer,Food processor,37,Kenwood,1982.0,40.0,Fixed,,Bedford Repair Café,2022-04-09,speed variation.
+rcdenmark_47782,Repair Café Denmark,DNK,AV-udstyr ~ Lampetit,Lamp,15,Unknown,,,Fixed,,Frederiksberg,2025-04-24,
+rcdenmark_25392,Repair Café Denmark,DNK,Computere/tablets ~ højttaler,Hi-Fi separates,13,jbl,,,Fixed,,Nibe,2025-02-04,
+rctoronto_2179,Repair Café Toronto,CAN,Printer,Printer/scanner,25,Unknown,,,Unknown,,Repair Café Toronto,2017-07-22,
+rcint_134799,Repair Café International,GBR,Computer equipment / phones ~ Printer,Printer/scanner,25,Unknown,,,End of life,,Chorley,2024-02-10,
+rcdenmark_4140,Repair Café Denmark,DNK,Lamper ~ Antikke lamper,Lamp,15,Unknown,,,End of life,Lack of equipment,Frederiksberg,2024-01-18,
+anstiftung_37469,anstiftung,DEU,Haushaltsgeräte ~ Kaffeemaschine,Coffee maker,36,Medion,,,Fixed,,76289,2025-02-08,Temperatursicherung defekt.
+rcint_68239,Repair Café International,NLD,Household appliances electric ~ Table lamp,Lamp,15,Unknown,,,Fixed,,Middelburg,2020-01-11,draadbreuk. doet niets meer. breuk hersteld.
+restart_25658,The Restart Project,GBR,Laptop medium ~ Laptop,Laptop,16,Apple,2007.0,15.0,End of life,Lack of equipment,Fixing Factory Brent,2022-08-01,too old for IOS. try chrome os instead 00253.
+rcdenmark_43651,Repair Café Denmark,DNK,Husholdningsapparater ~ strygejern,Iron,40,Unknown,,,Fixed,,Vanløse,2023-02-12,
+restart_11304,The Restart Project,GBR,Small kitchen item ~ Fridge,Large home electrical,17,Unknown,2016.0,3.0,Repairable,,Chesterfield Repair Cafe,2019-02-09,not working.
+restart_89524,The Restart Project,NOR,Portable radio ~ radio,Portable radio,23,Exilble,2014.0,10.0,Fixed,,Restarters Norway,2024-10-19,
+rcwales_14190,Repair Cafe Wales,GBR,Electrical Item ~ Hi-Fi Integrated,Hi-Fi integrated,12,Ferguson,,,Repairable,,Wrecsam,2024-01-27,Not working.
+rcwales_28210,Repair Cafe Wales,GBR,Electrical Item ~ Battery / Charger / Adapter,Battery/charger/adapter,2,Guild,,,Unknown,,Llangollen,2024-08-17,Charger for electric screwdriver.
+restart_50638,The Restart Project,BEL,Power tool ~ pèse personne,Small home electrical,28,Unknown,2014.0,10.0,End of life,,Repair Café Ans,2024-06-16,
+rcint_134227,Repair Café International,GBR,Household appliances electric ~ Iron,Iron,40,Unknown,,,End of life,No way to open product,Kenilworth,2024-11-17,No. Water leaks out.
+rcint_115269,Repair Café International,DEU,Display and sound equipment ~ HIFI-Anlage,Hi-Fi integrated,12,Philips,,,End of life,,Ochtrup DE,2024-12-07,"CD-Laufwerk außer Betrieb gesetzt, Gerät ist Schrott. CD klemmt / sitzt fest."
+rcint_113463,Repair Café International,GBR,Computer equipment / phones ~ Turntable / record player,Hi-Fi integrated,12,Itek,2021.0,3.0,Fixed,,Weymouth,2024-05-11,Taken home. Sound knob only gives a low volume. Replaced an integrated circuit board. Tested ok_x000d_
+rcint_46466,Repair Café International,FRA,Toys electric ~ Music book,Toy,32,Unknown,,,Repairable,,Tours,2021-11-27,HP hs et à remplacer. Plus de son. Infos sur la réf du nouveau composant et commander du haut parleur par l'usager.
+restart_562,The Restart Project,GBR,Power tool ~ Drill,Power tool,24,Unknown,,,Repairable,,Hackney Fixers,2014-04-12,"Drill, doesn't work."
+rcdenmark_7979,Repair Café Denmark,DNK,Andet ~ Twinkly lyskæde,Decorative or safety lights,3,Twinkly,,,End of life,,Allerød,2024-11-30,
+restart_1102,The Restart Project,GBR,Kettle,Kettle,14,Unknown,,,Fixed,,Restart HQ,2015-01-14,Kettle - Bad contact to base -
+rcdenmark_45955,Repair Café Denmark,DNK,Lamper ~ lampe,Lamp,15,Frandsen,,,Fixed,,Aabenraa,2024-10-29,
+rcint_106951,Repair Café International,NLD,Household appliances electric ~ Coffee maker,Coffee maker,36,Philips,2016.0,8.0,Fixed,,Assen,2024-10-05,schakelaar is naar binnen gedrukt. schakelaar is naar binnen gedrukt. knopje vervangen uit andere oude senseo.
+rcint_14115,Repair Café International,NLD,Clocks / alarm clocks ~ Clock,Watch/clock,35,Unknown,,,End of life,,Oirsbeek,2019-02-02,veer is kapot.
+rcwales_13444,Repair Cafe Wales,GBR,Electrical Item ~ Sewing machine,Sewing machine,27,Aldi/Lidl,,,Fixed,,Cowbridge,2024-01-20,not sure.
+anstiftung_5528,anstiftung,DEU,Computer ~ Drucker,Printer/scanner,25,Anet,2015.0,5.0,Fixed,,5073,2020-08-25,"Er förderte das Material nicht richtig nach und druckte nicht gut. Wir schauten uns die Filamentzufuhr an und reinigten den Vortrieb. Der Besitzer hatte noch nicht viel Erfahrung mit solchen Geräte und so erklärten wir ihm noch ein paar Basics. Nachdem die Temperatur des Heizelements entsprechend des verwendeten Materials eingestellt war, druckte das Gerät wieder gut."
+rcint_128758,Repair Café International,USA,Computer equipment / phones ~ Controller,Small home electrical,28,Unknown,,,Fixed,,Central Arkansas,2024-09-15,dirty switch. part of it stops working. clean the circuit board.
+restart_103699,The Restart Project,BEL,Small kitchen item ~ fer a galette,Small kitchen item,29,frifri,2019.0,6.0,Fixed,,Repair Café Houffalize,2025-02-01,remplacement diode 240 degrés. vérification du thermostat.
+fixitclinic_1192,Fixit Clinic,USA,SSW Radio /Dual Conversion12 Bands/Dual Clock/FM Stereo/SW/MW/PLL Synthesized Receiverual Clock Radio,Portable radio,23,SONY,,,Repairable,,Fixit Clinic,2018-01-19,". It was fixed however I dropped it 6 months ago. Well, it was fixed once I am certain you guys can do it again. If you cannot, then nobody can! It's a cool looking little radio. I saw one on E-Bay but it was sold quite awhile ago."
+rcwales_13743,Repair Cafe Wales,GBR,Electrical Item ~ Vacuum,Vacuum,34,VAX,,,Fixed,,Port Talbot Repair Cafe,2024-02-10,No power.
+rcint_30922,Repair Café International,FRA,Household appliances electric ~ Vacuum cleaner,Vacuum,34,Unknown,2014.0,6.0,Fixed,,Fougères,2020-02-29,Prise défaillante. Ne démarre plus.
+rcint_98887,Repair Café International,GBR,Display and sound equipment ~ Headphones,Headphones,11,Xbox,2023.0,0.0,Repairable,,Wirral,2023-12-03,Appears to charge correctly. Doesn't charge.
+rcint_16142,Repair Café International,NLD,Computer equipment / phones ~ Bicycle computer,Tablet,30,Union,2016.0,3.0,Fixed,,Utrecht-Oost,2019-03-30,batterij leeg en vervangen. doet het niet.
+rcint_120318,Repair Café International,GBR,Household appliances electric ~ Vacuum cleaner,Vacuum,34,Unknown,,,Repairable,,High Wycombe,2025-03-08,"Battery not holding charge. Not charging properly, losing power. Ad. Advised to buy new battery."
+restart_68785,The Restart Project,FRA,Power tool ~ Ponceuse,Power tool,24,Unknown,,,End of life,,Générations Repair Cantaing-sur-Escaut,2024-02-27,Intérieur brûlé.
+restart_94527,The Restart Project,GBR,Misc ~ microwave,Large home electrical,17,Unknown,2013.0,11.0,End of life,Spare parts not available,Harborough Fixers,2024-11-23,
+rcint_108785,Repair Café International,NLD,Household appliances electric ~ Sandwich maker,Small kitchen item,29,Tefal,2022.0,2.0,Repairable,,Eindhoven-Woensel,2024-10-25,"Tweemaal draad doorgebrand, en thermostaat kapot. Hij wordt niet warm. Thermostaat kopen en zelf monteren of terugkomen."
+anstiftung_38322,anstiftung,DEU,Elektro divers ~ Fön,Hair dryer,39,Siemens,,,Fixed,,65425,2024-10-26,stinkt elektrisch Ansaugsieb gereinigt!!!
+restart_438,The Restart Project,GBR,Kettle,Kettle,14,Unknown,,,Fixed,,Restart HQ,2014-02-19,Kettle - Not heating adequately -
+rcdenmark_37352,Repair Café Denmark,DNK,Lamper ~ Bordlampe,Lamp,15,Halogen,,,Fixed,,Ringsted,2024-10-26,
+rcwales_16297,Repair Cafe Wales,GBR,Electrical Item ~ Large Home Electrical,Large home electrical,17,Durhand,,,Fixed,,St Dogmaels,2024-06-29,It won't switch on.
+anstiftung_6791,anstiftung,DEU,Haushaltsgeräte ~ Staubsauger,Vacuum,34,AEG,2013.0,8.0,Fixed,,3389,2021-09-09,Die Akkus ließen trotz voller Ladung sehr schnell nach. Der Besitzer hatte schon Ersatzakkus besorgt und so konnten wir sie gleich gemeinsam auswechseln.
+restart_35033,The Restart Project,GBR,Lamp,Lamp,15,Unknown,,,Fixed,,Southampton Repair Cafe,2019-01-19,
+anstiftung_13048,anstiftung,DEU,Unterhaltungselektronik ~ Radio,Portable radio,23,JVC,,,Fixed,,2711,2022-12-14,USB anlöten.
+restart_9476,The Restart Project,USA,Small kitchen item ~ pressure cooker,Small kitchen item,29,Unknown,2017.0,1.0,Repairable,,Culture of Repair,2018-10-06,handle broke off.
+rcint_22451,Repair Café International,CAN,Household appliances electric ~ Toaster,Toaster,31,Oster,2012.0,7.0,Fixed,,Vancouver,2019-09-29,it actually works. locking mechanism doesn't engage (doesn't stay down)
+restart_18232,The Restart Project,ESP,Vacuum,Vacuum,34,Silvercrest,2018.0,2.0,Repairable,,Restarters Barcelona,2020-10-17,
+rcint_118553,Repair Café International,NLD,Household appliances electric ~ Transformer,Battery/charger/adapter,2,Unknown,,,End of life,No way to open product,Wijk bij Duurstede,2024-11-09,
+anstiftung_6939,anstiftung,DEU,Elektro divers ~ Spielzeug,Toy,32,LEGO,,,Fixed,,2711,2021-08-18,Geht nicht an. Kontakte mussten gereinigt werden.
+rcwales_16281,Repair Cafe Wales,GBR,Electrical Item ~ Power Tool e.g. DIY tool,Power tool,24,Bosch AHS,,,Repairable,,"Swansea, City Centre",2024-06-28,Not sure if Battery is Dead or other problem Light on charger on but not working ! Battery Charger ok !
+restart_63392,The Restart Project,GBR,Toy ~ Kids Toy,Toy,32,Fisher-Price,2009.0,15.0,Fixed,,Remake Repair Hub,2024-02-10,"Corroded batteries prevented toy feautures to work, cleaning the battery ports allowed cleaner connection- jut needs a bit more cleaning at home."
+anstiftung_22352,anstiftung,DEU,Haushaltsgeräte ~ Kaffeemaschine,Coffee maker,36,WMF,2019.0,5.0,Fixed,,5073,2024-04-23,"Heizung geht nicht mehr. Auch hier fanden wir den Klassiker unter den Fehlern bei den Heizgeräten. Die Thermosicherung war abgeschmolzen. Ein Wechsel lies den unerbittlichen Ritter der Entmüdung wieder zum Leben erblühen. Wir fanden allerdings keinen Grund, wieso die Thermosicherung ausgelöst hat."
+rcint_99984,Repair Café International,GBR,Household appliances electric ~ Coffee maker,Coffee maker,36,Unknown,,,End of life,,Farnham,2023-09-09,Flush through tired to prime pump. Unable to diagnose. It does not pump water.
+rcdenmark_33996,Repair Café Denmark,DNK,Husholdningsapparater ~ Kettle,Kettle,14,Concept,,,End of life,,Odense,2025-04-27,
+rcint_46971,Repair Café International,FRA,Household appliances electric ~ Vacuum cleaner,Vacuum,34,Philips,,,Repairable,,Pont-à-Mousson,2023-02-18,"faiblesse du moteur, filtre encrassé. le moteur fait du bruit et n'aspire plus."
+restart_5935,The Restart Project,GBR,Toaster,Toaster,31,Avanti,,,End of life,,Restarters Kensal to Kilburn,2017-09-09,
+rcint_135519,Repair Café International,FRA,Display and sound equipment ~ Receiver,Hi-Fi separates,13,Unknown,,,End of life,,Gif-sur-Yvette,2024-11-06,ne recoit plus l'info.
+rcint_123199,Repair Café International,GBR,Household appliances electric ~ Toaster,Toaster,31,Russell Hobbs,,,Fixed,,Stokesley and villages,2025-01-18,"Nothing obvious. Tripped electrical supply. Crumbs cleaned out, ensured air flow around heating elements not obstructed, element partially warped with heat, elements gets close to wire trays."
+rcwales_32451,Repair Cafe Wales,GBR,Electrical Item ~ Flat Screen e.g. TVs and monitors,Flat screen,8,Toshiba,,,Repairable,,Newcastle Emlyn,2025-01-11,Sound but no picture.
+restart_70930,The Restart Project,NZL,Toaster ~ toaster,Toaster,31,Breville,2016.0,8.0,Repairable,,Motueka Repair Cafe,2024-04-12,Unable to access screws to dismantle otherwise it is repairable.
+restart_67673,The Restart Project,GBR,Toy ~ Toy,Toy,32,Unknown,,,Fixed,,Cambridgeshire Repair Cafe Network,2024-03-23,
+restart_48669,The Restart Project,BEL,Misc ~ four multifonctionnel,Small kitchen item,29,whirpool,,,Fixed,,Repair Café de Perwez,2023-02-13,plateau intérieur ne tourne plus de manière optimal.
+rcint_93189,Repair Café International,NLD,Household appliances electric ~ Electric kettle / Electric jug,Kettle,14,Severin,2019.0,4.0,Fixed,,Dinxperlo,2023-11-02,veerspanning deksel te laag. wordt te heet. veerspanning verhoogd.
+rcint_9399,Repair Café International,USA,Clocks / alarm clocks ~ Clock,Watch/clock,35,Unknown,1982.0,36.0,Repairable,,New Paltz NY,2018-09-08,will take to local clock repair.
+anstiftung_21761,anstiftung,DEU,Haushaltsgeräte ~ Küchenmaschine,Food processor,37,Kenwood,2019.0,5.0,End of life,,32564,2024-04-09,"Keine Funktion, Motor verbrannt,"
+restart_14624,The Restart Project,CAN,Laptop medium ~ Laptop,Laptop,16,Unknown,,,Repairable,,Réparothons INSERTECH (Montreal),2019-09-12,Booting time.
+rcint_56525,Repair Café International,NLD,Household appliances electric ~ Robotic vacuum cleaner,Vacuum,34,Roomba,,,Fixed,,Oosterbeek,2023-10-21,laad contacten vuil. laadt niet meer op. schoongemaakt.
+restart_53545,The Restart Project,GBR,Vacuum ~ Vaacum Cleaner,Vacuum,34,Hoover,2020.0,4.0,Fixed,,Wickham Repair Cafe,2024-07-10,
