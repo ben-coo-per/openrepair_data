@@ -9,7 +9,7 @@ import plotly.express as px
 
 from components.filters import apply_sidebar_filters
 from components.metrics import metric_row
-from components.charts import status_donut, horizontal_bar, area_chart, line_chart
+from components.charts import status_donut, horizontal_bar, area_chart, line_chart, apply_defaults
 from data.constants import STATUS_COLORS
 
 
@@ -75,6 +75,7 @@ def render(df):
         )
         fig = area_chart(yearly, x='year', y='count', color='repair_status',
                          title='Repair Volume Over Time by Status')
+        fig.update_yaxes(title_text='Number of Repairs')
         st.plotly_chart(fig, use_container_width=True)
 
     with col4:
@@ -90,8 +91,49 @@ def render(df):
             text='success_rate',
         )
         fig.update_traces(texttemplate='%{text:.1f}%')
-        fig.update_yaxes(title_text='Success Rate (%)')
+        fig.update_yaxes(title_text='Success Rate (%)', range=[0, 100])
         st.plotly_chart(fig, use_container_width=True)
+
+    # --- Row 3: Year of Manufacture vs Repair Outcomes ---
+    st.markdown("---")
+    st.subheader("Repair Outcomes by Year of Manufacture")
+
+    yom_total = len(filtered)
+    yom_data = filtered[filtered['year_of_manufacture'].notna()].copy()
+    yom_data['year_of_manufacture'] = pd.to_numeric(yom_data['year_of_manufacture'], errors='coerce')
+    yom_data = yom_data.dropna(subset=['year_of_manufacture'])
+    yom_data['year_of_manufacture'] = yom_data['year_of_manufacture'].astype(int)
+    yom_data = yom_data[(yom_data['year_of_manufacture'] >= 1980) & (yom_data['year_of_manufacture'] <= 2023)]
+
+    # Keep only years with enough records
+    yom_counts = yom_data.groupby('year_of_manufacture').size()
+    valid_years = yom_counts[yom_counts >= 10].index
+    yom_data = yom_data[yom_data['year_of_manufacture'].isin(valid_years)]
+
+    if yom_data.empty:
+        st.info("Not enough year-of-manufacture data to display this chart.")
+    else:
+        yom_agg = (
+            yom_data.groupby(['year_of_manufacture', 'repair_status'])
+            .size()
+            .reset_index(name='count')
+        )
+        fig = px.bar(
+            yom_agg, x='year_of_manufacture', y='count', color='repair_status',
+            barmode='stack',
+            color_discrete_map=STATUS_COLORS,
+            title='Repair Outcomes by Year of Manufacture',
+            labels={'year_of_manufacture': 'Year of Manufacture', 'count': 'Number of Repairs', 'repair_status': 'Outcome'},
+        )
+        fig.update_xaxes(title_text='Year of Manufacture', dtick=5)
+        fig.update_yaxes(title_text='Number of Repairs')
+        apply_defaults(fig)
+        st.plotly_chart(fig, use_container_width=True)
+        st.caption(
+            f"Based on {len(yom_data):,} records with year of manufacture data "
+            f"({len(yom_data)/yom_total*100:.1f}% of filtered records). "
+            "Years with fewer than 10 records are excluded."
+        )
 
     # --- Download ---
     st.download_button(

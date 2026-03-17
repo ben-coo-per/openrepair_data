@@ -8,7 +8,7 @@ import pandas as pd
 import plotly.express as px
 
 from components.filters import apply_sidebar_filters
-from components.charts import horizontal_bar
+from components.charts import horizontal_bar, apply_defaults
 from data.constants import STATUS_COLORS
 
 
@@ -73,7 +73,8 @@ def render(df):
         color_continuous_scale='Viridis',
         title=f'{"Repair Volume" if map_metric == "count" else "Success Rate"} by Country',
     )
-    fig.update_layout(template='plotly_white', margin=dict(l=0, r=0, t=50, b=0))
+    apply_defaults(fig)
+    fig.update_layout(margin=dict(l=0, r=0, t=50, b=0))  # map needs edge-to-edge width
     st.plotly_chart(fig, use_container_width=True)
 
     # --- Data table ---

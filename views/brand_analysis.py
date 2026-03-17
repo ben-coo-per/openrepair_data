@@ -8,7 +8,7 @@ import pandas as pd
 import plotly.express as px
 
 from components.filters import apply_sidebar_filters
-from components.charts import horizontal_bar, scatter_chart
+from components.charts import horizontal_bar, scatter_chart, apply_defaults
 from data.constants import STATUS_COLORS
 
 
@@ -71,7 +71,7 @@ def render(df):
         title=f'Top {top_n} Brands by Repair Volume & Outcome (min {min_repairs})',
         labels={'count': 'Repairs', 'brand': 'Brand', 'repair_status': 'Status'},
     )
-    fig.update_layout(template='plotly_white')
+    apply_defaults(fig)
     st.plotly_chart(fig, use_container_width=True)
 
     # --- Bubble scatter: success rate vs EOL rate (size = volume) ---

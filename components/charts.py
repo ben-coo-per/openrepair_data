@@ -14,12 +14,17 @@ _LAYOUT_DEFAULTS = dict(
     font=dict(size=12),
     paper_bgcolor='rgba(0,0,0,0)',
     plot_bgcolor='rgba(0,0,0,0)',
+    legend_title_text='',
 )
 
 
-def _apply_defaults(fig):
+def apply_defaults(fig):
     fig.update_layout(**_LAYOUT_DEFAULTS)
     return fig
+
+
+# Keep private alias for internal use
+_apply_defaults = apply_defaults
 
 
 def status_donut(df, title="Repair Status Distribution"):
@@ -31,7 +36,7 @@ def status_donut(df, title="Repair Status Distribution"):
         color='status', color_discrete_map=color_map,
         hole=0.45, title=title,
     )
-    fig.update_traces(textinfo='percent+label')
+    fig.update_traces(textinfo='percent', textposition='inside')
     return _apply_defaults(fig)
 
 

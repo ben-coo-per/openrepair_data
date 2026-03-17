@@ -8,7 +8,7 @@ import pandas as pd
 import plotly.express as px
 
 from components.filters import apply_sidebar_filters
-from components.charts import horizontal_bar, heatmap
+from components.charts import horizontal_bar, heatmap, apply_defaults
 from data.constants import STATUS_COLORS
 
 
@@ -65,7 +65,7 @@ def render(df):
         orientation='h', barmode='stack',
         title=f'Repair Barriers by {dim_col.replace("_", " ").title()} (Top {top_n})',
     )
-    fig.update_layout(template='plotly_white')
+    apply_defaults(fig)
     st.plotly_chart(fig, use_container_width=True)
 
     # --- Heatmap ---

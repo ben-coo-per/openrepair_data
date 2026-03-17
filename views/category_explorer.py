@@ -8,7 +8,7 @@ import pandas as pd
 import plotly.express as px
 
 from components.filters import apply_sidebar_filters
-from components.charts import horizontal_bar, stacked_bar
+from components.charts import horizontal_bar, stacked_bar, apply_defaults
 from data.constants import STATUS_COLORS
 
 
@@ -94,8 +94,9 @@ def render(df):
             color_discrete_map=STATUS_COLORS,
             labels={'count': 'Number of Repairs'},
         )
+        apply_defaults(fig)
         fig.update_layout(
-            barmode='stack', template='plotly_white',
+            barmode='stack',
             yaxis=dict(categoryorder='array', categoryarray=totals.index.tolist()),
         )
     else:
